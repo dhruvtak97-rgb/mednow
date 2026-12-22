@@ -1,0 +1,27 @@
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Python virtual envs & caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# OS & editor files
+.DS_Store
+*.swp
+*.swo
+*.log
+
+# Unused stray files
+mednow-customer/components/main.py
+mednow-customer/components/qrcode.png
